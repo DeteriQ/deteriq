@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="logo.png" width="160" alt="DETERIQ">
+</p>
+
 # DETERIQ
 
 **Crash-test your agent before it touches a stock.**
