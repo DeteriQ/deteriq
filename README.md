@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo.png" width="160" alt="DETERIQ">
+  <img src="logo.svg" width="160" alt="DETERIQ">
 </p>
 
 # DETERIQ
