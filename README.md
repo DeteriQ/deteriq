@@ -60,6 +60,7 @@ Full documentation: https://deteriq.cloud
 ## Token
 
 $DETERIQ runs on Robinhood Chain (4663) with a fixed supply of **1,000,000,000**.
+**Contract:** 0xd44e87610cb8dfe2bfba4551357da697c8924cfd
 
 Trading carries a **3% fee — 1% Pons, 2% creator**. Creator fees are allocated **50% to capacity, 25% to operations and 25% to development**. Fees sustain the laboratory and the work around it.
 
